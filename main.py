@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Late Again: The One-Line Excuse Contest - one-liner for the make.fun bounty.
 
-Late excuse: bed staged a hostage negotiation, demanded five more minutes as ransom.
+A hostage-negotiation excuse where the bed wins and the alarm loses.
 """
 import os
 from pathlib import Path
