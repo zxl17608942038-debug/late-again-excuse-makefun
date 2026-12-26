@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Late Again: The One-Line Excuse Contest - one-liner for the make.fun bounty.
 
-Late excuse: GPS and I had a disagreement, it rerouted through my excuses.
+Late excuse: bed staged a hostage negotiation, demanded five more minutes as ransom.
 """
 import os
 from pathlib import Path
 
-LINE = "I'm late because my GPS held a grudge and rerouted me through every excuse I've ever given it."
+LINE = "I'm late because my bed staged a hostage negotiation and demanded five more minutes as ransom."
 LIMIT = 160
 
 
