@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/zxl17608942038-debug/late-again-excuse-makefun/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/zxl17608942038-debug/late-again-excuse-makefun/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
 
-An original one-liner (103 characters, under the 160 limit), written to `entry.txt` by `main.py`.
+An original one-liner (94 characters, under the 160 limit), written to `entry.txt` by `main.py`.
 
 ## Run it
 

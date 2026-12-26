@@ -6,7 +6,7 @@ Late excuse: GPS and I had a disagreement, it rerouted through my excuses.
 import os
 from pathlib import Path
 
-LINE = "Sorry I'm late: my GPS and I had a disagreement, so it rerouted me through every excuse I've ever used."
+LINE = "I'm late because my GPS held a grudge and rerouted me through every excuse I've ever given it."
 LIMIT = 160
 
 
