@@ -6,7 +6,7 @@ Late excuse: bed staged a hostage negotiation, demanded five more minutes as ran
 import os
 from pathlib import Path
 
-LINE = "I'm late because my bed staged a hostage negotiation and demanded five more minutes as ransom."
+LINE = "I'm late because my bed took me hostage and demanded five more minutes as ransom."
 LIMIT = 160
 
 
